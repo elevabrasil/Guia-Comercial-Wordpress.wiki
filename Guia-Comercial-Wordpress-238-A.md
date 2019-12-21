@@ -1,0 +1,1 @@
+O  [Guia Comercia Wordpress](https://www.bceleva.com.br/produto/template-guia-comercial-wordpress-super-eleva-238/) é muito querido do Google por já vir otimizado. Além disto ele vem com muitas opções para se configurar.
